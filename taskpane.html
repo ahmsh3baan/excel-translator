@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cell Translator</title>
+  <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+  <link rel="stylesheet" href="taskpane.css">
+</head>
+<body>
+  <main>
+    <h1>Cell Translator</h1>
+    <p class="hint">Select some cells in the sheet, pick the languages, then press <b>Translate</b>.
+      The ribbon buttons on the Home tab use these same settings.</p>
+
+    <div class="langs">
+      <label>From
+        <select id="from"></select>
+      </label>
+      <button id="swap" class="icon" title="Swap languages" aria-label="Swap languages">⇄</button>
+      <label>To
+        <select id="to"></select>
+      </label>
+    </div>
+
+    <fieldset>
+      <legend>Put the translation</legend>
+      <label class="radio"><input type="radio" name="mode" value="replace" checked> In the same cells (replace)</label>
+      <label class="radio"><input type="radio" name="mode" value="right"> In the column to the right</label>
+    </fieldset>
+
+    <div class="buttons">
+      <button id="translate" class="primary">Translate</button>
+      <button id="undo">Undo</button>
+    </div>
+
+    <div id="status" role="status" aria-live="polite"></div>
+
+    <details>
+      <summary>More options</summary>
+      <label>Email (optional)
+        <input id="email" type="email" placeholder="you@example.com">
+      </label>
+      <p class="small">The free translation service allows about 5,000 characters a day.
+        Adding an email raises that to about 50,000. It is sent only to the translation service.</p>
+    </details>
+  </main>
+  <script src="taskpane.js"></script>
+</body>
+</html>
