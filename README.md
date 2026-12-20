@@ -1,5 +1,10 @@
 # Cell Translator: an Excel add-in
 
+> **Two versions are in this repository:**
+> - **Desktop (Excel for Windows)**: a file that lives on your computer. No website needed, so the repository can stay private.
+>   See **[desktop/README.md](desktop/README.md)**.
+> - **Web add-in** (this page): works in Excel on the web, Windows and Mac, but has to be hosted online (for example on GitHub Pages).
+
 Select cells, then click **Translate**. Click **Undo Translate** to get the original text back.
 
 These buttons appear in the **Translate** group on Excel's **Home** tab:

@@ -76,7 +76,9 @@ async function translateChunk(text, from, to, email) {
   if (String(data.responseStatus) !== "200") {
     throw new Error(data.responseDetails || "The translation service refused the request.");
   }
-  return decodeEntities(data.responseData.translatedText);
+  const translated = decodeEntities(data.responseData.translatedText);
+  if (/^MYMEMORY WARNING/i.test(translated)) throw new Error(translated); // daily limit reached
+  return translated;
 }
 
 function decodeEntities(s) {
