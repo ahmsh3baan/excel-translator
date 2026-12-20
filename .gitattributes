@@ -1,1 +1,2 @@
-*.bas text eol=crlf
+# Keep Windows line endings so the VBA editor imports the module cleanly
+*.bas -text
