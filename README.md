@@ -32,7 +32,7 @@ GitHub Pages hosts it for free.
 1. The files are already in this repository. GitHub Pages is free only for **public** repositories, so make it public first
    (**Settings → General → Danger Zone → Change visibility**), or use a paid GitHub plan.
 2. In the repository, go to **Settings → Pages**. Under *Branch*, pick `main` and `/ (root)`, then click **Save**.
-3. After a minute, the site is live at `https://YOUR-USERNAME.github.io/excel-translator/`.
+3. After a minute, the site is live at `https://ahmsh3baan.github.io/excel-translator/`.
    To check, open `.../taskpane.html` in your browser.
 
 ### 2. Check the manifest address
