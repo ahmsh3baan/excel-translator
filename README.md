@@ -29,16 +29,17 @@ GitHub Pages hosts it for free.
 
 ### 1. Put the files online
 
-1. Create a GitHub account, then create a new **public** repository named `excel-translator`.
-2. Upload every file in this folder to it, including the `assets` folder.
-3. In the repository, go to **Settings → Pages**. Under *Branch*, pick `main` and `/ (root)`, then click **Save**.
-4. After a minute, the site is live at `https://YOUR-USERNAME.github.io/excel-translator/`.
+1. The files are already in this repository. GitHub Pages is free only for **public** repositories, so make it public first
+   (**Settings → General → Danger Zone → Change visibility**), or use a paid GitHub plan.
+2. In the repository, go to **Settings → Pages**. Under *Branch*, pick `main` and `/ (root)`, then click **Save**.
+3. After a minute, the site is live at `https://YOUR-USERNAME.github.io/excel-translator/`.
    To check, open `.../taskpane.html` in your browser.
 
-### 2. Point the manifest at your site
+### 2. Check the manifest address
 
-Open `manifest.xml` and replace **every** `YOUR-USERNAME` with your GitHub username
-(in a text editor: Find & Replace All). Save the file. You do **not** need to upload it.
+`manifest.xml` already points at `https://ahmsh3baan.github.io/excel-translator/`.
+If you host the files somewhere else, replace that address everywhere in `manifest.xml`.
+Download `manifest.xml` to your computer for the next step.
 
 ### 3. Load it into Excel
 
